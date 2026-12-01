@@ -11,3 +11,9 @@
 # Syarat & Ketentuan aplikasi Markas Walet (URL Terms of Service di Google Play).
 /terms                /terms-of-service/  301
 /syarat-ketentuan     /terms-of-service/#id  301
+
+# Kebijakan Privasi aplikasi Markas Walet (URL Privacy Policy & hapus akun di Google Play).
+/privacy              /privacy-policy/  301
+/kebijakan-privasi    /privacy-policy/#id  301
+/delete-account       /privacy-policy/#delete-account  301
+/hapus-akun           /privacy-policy/#hapus-akun  301
