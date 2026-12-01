@@ -7,3 +7,7 @@
 /parfum_walet/*       /parfumwalet1/  301
 /parfumwalet          /parfumwalet1/  301
 /parfumwalet/*        /parfumwalet1/  301
+
+# Syarat & Ketentuan aplikasi Markas Walet (URL Terms of Service di Google Play).
+/terms                /terms-of-service/  301
+/syarat-ketentuan     /terms-of-service/#id  301
