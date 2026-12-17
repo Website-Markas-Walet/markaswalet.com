@@ -4,7 +4,7 @@ description: "Halo, Pak Bos! Kalau kita bicara soal burung walet, pasti nggak as
 pubDate: "2024-08-21"
 author: "Markas Walet"
 image: "/wp-content/uploads/2024/08/Bentuk-sarang-burung-walet.jpg"
-canonical: "https://markaswalet.com/article/5-saudara-burung-walet-di-indonesia/"
+canonical: "https://markaswalet.com/id/article/5-saudara-burung-walet-di-indonesia/"
 ---
 
 ![saudara burung walet](/wp-content/uploads/2024/08/burung-walet-di-udara.jpg)
@@ -107,7 +107,7 @@ Setelah mengenal lebih dekat berbagai jenis walet dan ciri khasnya, Pak Bos, kin
 
 Perbedaan morfologi di antara spesies walet ini menunjukkan betapa cerdasnya mereka beradaptasi dengan lingkungan dan kebiasaan makannya. Misalnya, walet dengan sayap yang lebih panjang dan runcing cenderung terbang lebih cepat dan berburu serangga di udara terbuka, sementara walet dengan sayap yang lebih pendek dan bulat lebih suka terbang perlahan dan mencari makanan di sekitar vegetasi. Selain itu, bentuk paruh juga berperan penting dalam menentukan jenis serangga yang dimakan walet. Paruh yang lebih lebar ideal untuk menangkap serangga besar, sedangkan paruh yang lebih kecil dan runcing lebih efektif untuk menangkap serangga kecil dan lunak. Menarik, bukan?
 
-**Baca juga:** [Burung Walet Punya Kembaran? : Keanekaragaman dan Adaptasi Burung Walet dan Burung Serupa Walet (Bagian 1)](/keanekaragaman-dan-adaptasi-walet/)
+**Baca juga:** [Burung Walet Punya Kembaran? : Keanekaragaman dan Adaptasi Burung Walet dan Burung Serupa Walet (Bagian 1)](/id/article/keanekaragaman-dan-adaptasi-walet/)
 
 Dari pembahasan di atas, kita telah mengenal beragam saudara burung walet yang ada di Indonesia, masing-masing dengan morfologi, perilaku, dan nilai ekonominya yang unik. Adaptasi yang dimiliki oleh setiap spesies ini menunjukkan bagaimana mereka mampu bertahan dan berinteraksi dengan lingkungan sekitar. Dari walet sarang putih yang bernilai tinggi hingga walet tanah yang tidak memiliki nilai jual, semuanya memiliki peran penting dalam ekosistem dan budaya kita.
 

@@ -4,7 +4,7 @@ description: "Pakai suara panggil, tarik, dan inap itu udah jadi trik andalan ba
 pubDate: "2025-02-19"
 author: "Markas Walet"
 image: "/wp-content/uploads/2025/02/RBW-di-Area-Laut.png"
-canonical: "https://markaswalet.com/article/cara-pilih-suara-walet-yang-pas-di-setiap-lokasi-rbw/"
+canonical: "https://markaswalet.com/id/article/cara-pilih-suara-walet-yang-pas-di-setiap-lokasi-rbw/"
 ---
 
 ![](/wp-content/uploads/2024/09/RBW-8-scaled.jpg)

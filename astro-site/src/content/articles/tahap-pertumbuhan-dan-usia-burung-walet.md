@@ -75,4 +75,4 @@ Pak Bos, gimana nih? Sudah makin paham kan soal usia burung walet dan pengaruhny
 
 Nah, biar budidaya walet Pak Bos makin sukses, yuk **konsultasikan langsung dengan ahlinya**! Kami siap bantu Pak Bos atur strategi budidaya walet yang paling cuan, mulai dari manajemen reproduksi, pakan, sampai lingkungan RBW. Jangan sampai ketinggalan ya, Pak Bos! [Hubungi kami sekarang](https://docs.google.com/document/d/1Fz1OUPSqHGmHR5eLjrS3f4ax42s1gi-AbpG2sEQzOH8/edit?disco=AAABSV4YXrA) dan dapatkan tips-tips jitu budidaya walet dari ahlinya!
 
-**Baca juga:** [Mengenal Burung Walet: Ciri-ciri Morfologi, Habitat, dan lingkungan Ideal untuk Budidaya yang Efektif](/mengenal-burung-walet-untuk-budidaya-efektif/)
+**Baca juga:** [Mengenal Burung Walet: Ciri-ciri Morfologi, Habitat, dan lingkungan Ideal untuk Budidaya yang Efektif](/id/article/mengenal-ciri-burung-walet/)
